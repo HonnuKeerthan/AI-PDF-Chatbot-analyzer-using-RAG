@@ -50,10 +50,7 @@ One chat thread per user, no OCR, no login rate limiting. Source tags list retri
 Built a multi-user RAG web app (FastAPI, LangChain, Chroma, SQLite) that answers
 questions over PDFs with page citations, relevance filtering and hashed-password login.
 
-## Interview questions
-- **Why RAG instead of sending the whole PDF?** Cheaper, fits the context limit, and allows citations.
-- **Why chunk overlap?** So ideas crossing a boundary are not lost.
-- **How do you reduce made-up answers?** Distance threshold, strict prompt, temperature 0. It lowers the risk, not to zero.
-- **How is prompt injection handled?** Document text is marked as untrusted data. This is partial protection.
-- **How are users isolated?** Searches filter by user_id and every document route checks ownership.
-- **Why cosine distance?** It compares the direction of meaning vectors, not their length.
+## project demo
+https://www.youtube.com/watch?v=B2iRuCnULLs
+
+
