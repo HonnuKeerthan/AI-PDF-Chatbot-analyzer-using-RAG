@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PageProof: ask your PDFs</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<form id="auth" hidden>
+  <h1>PDF CHATBOT</h1><p>Answers from your PDFs, with the page to prove it.</p>
+  <input id="user" placeholder="Username" required>
+  <input id="pass" type="password" placeholder="Password (8+ characters)" required>
+  <button value="login">Log in</button><button value="register" class="quiet">Create account</button>
+</form>
+<div id="app" hidden>
+  <aside>
+    <h2>PDF CHATBOT</h2>
+    <label class="drop">Add PDFs (10 MB each)<input id="files" type="file" accept=".pdf" multiple></label>
+    <ul id="docs"></ul>
+    <button id="clear" class="quiet">Clear chat</button>
+    <button id="theme" class="quiet">Switch theme</button>
+    <button id="logout" class="quiet">Log out</button>
+  </aside>
+  <main>
+    <section id="chat"></section>
+    <form id="ask"><input id="question" placeholder="Ask about your documents" maxlength="2000" required><button>Ask</button></form>
+  </main>
+</div>
+<p id="status" role="status"></p>
+<script src="js/app.js"></script>
+</body>
+</html>

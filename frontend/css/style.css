@@ -1,0 +1,23 @@
+:root{--bg:#f3f6f8;--panel:#fff;--ink:#14263a;--line:#d5dee6;--accent:#1f5fbf;--mark:#ffe875}
+[data-theme=dark]{--bg:#101a26;--panel:#182636;--ink:#e6eef5;--line:#2c3e52;--accent:#6ea8ff;--mark:#5c5317}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Avenir Next",system-ui,sans-serif}
+input,button{font:inherit;color:inherit;padding:.6rem .8rem;border:1px solid var(--line);border-radius:8px;background:var(--panel)}
+button{background:var(--accent);color:var(--bg);cursor:pointer;transition:filter .2s}
+button:hover{filter:brightness(1.12)}button:disabled{opacity:.5}
+.quiet{background:none;color:var(--ink)}
+#auth{max-width:340px;margin:12vh auto;display:grid;gap:.7rem;padding:1rem}
+#app{display:grid;grid-template-columns:280px 1fr;height:100dvh}
+aside{background:var(--panel);border-right:1px solid var(--line);padding:1rem;display:flex;flex-direction:column;gap:.6rem;overflow:auto}
+.drop{border:2px dashed var(--line);border-radius:12px;padding:1rem;cursor:pointer}
+.drop:hover{border-color:var(--accent)}.drop input{width:100%;border:0;padding:0}
+ul{list-style:none;padding:0;flex:1}li{border-bottom:1px solid var(--line);padding:.5rem 0;overflow-wrap:anywhere}
+li button,li select{font-size:.8rem;padding:.2rem .5rem;margin-right:.3rem}
+main{display:flex;flex-direction:column;min-height:0}
+#chat{flex:1;overflow:auto;padding:1.5rem max(1rem,calc(50% - 370px))}
+.msg{white-space:pre-wrap;margin-bottom:1rem}
+.user{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:.6rem 1rem;margin-left:20%}
+.source{background:var(--mark);font-size:.8rem;padding:0 .4rem;margin-right:.4rem}
+#ask{display:flex;gap:.5rem;padding:1rem max(1rem,calc(50% - 370px))}#question{flex:1}
+#status{position:fixed;top:.5rem;right:1rem;margin:0;background:var(--mark);padding:0 .6rem}#status:empty{display:none}
+@media(max-width:700px){#app{grid-template-columns:1fr;grid-template-rows:40dvh 60dvh}}
